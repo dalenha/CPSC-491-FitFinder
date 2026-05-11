@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "FitFinder",
+    "slug": "fitfinder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "fitfinder",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fitfinder.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "FitFinder needs access to your photos to add clothing items to your closet.",
+        "NSCameraUsageDescription": "FitFinder needs camera access to photograph clothing items."
+      }
+    },
+    "android": {
+      "package": "com.fitfinder.app",
+      "permissions": ["READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE", "CAMERA"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FitFinder needs access to your photos to add items to your closet."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/uploads/*
+!backend/uploads/.gitkeep
+.DS_Store
+*.log
